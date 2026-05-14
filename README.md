@@ -368,4 +368,4 @@ If this repository is used, please cite the associated manuscript:
 
 **PBPK Modeling of C7 HFPO-TA: Linking Mouse Pharmacokinetics to Human Exposure and Risk through Biomonitoring Data.**
 
-A formal citation can be added here after publication.
+A formal citation will be added here after publication.
