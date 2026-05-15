@@ -1,4 +1,4 @@
-# Code and Data Guide for HAZMAT-D-25-21364
+# Code and Data Guide
 
 This repository contains the R code and input data used for the PBPK modeling analyses in the manuscript:
 
